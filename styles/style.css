@@ -21,6 +21,9 @@
   color: #727272;
 }
 
+.text-color {
+  color: #FF900E;
+}
 .bg-light {
   background-color: rgba(255, 144, 14, 0.1);
 }
@@ -34,6 +37,21 @@
   border-radius: 8px;
   border: none;
 }
+
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+main > section {
+  margin-top: 130px;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
 
 
 /* navbar styles */
@@ -82,12 +100,52 @@
 }
 
 
+/* -----Team Section-------- */
+.teams {
+  align-items: center;
+  gap: 73px;
+}
+
+.team-img-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+#quick-list {
+  font-weight: 500;
+}
+
 
 
 
 /* ---------------Responsive Media Query------------- */
+
+/* small device */
 @media screen and (max-width: 576px) {
-  .navbar, .nav-links {
+  .navbar, .nav-links, .teams {
     flex-direction: column;
+  }
+
+  .team-img-container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .our-features {
+    text-align: center;
+  }
+
+}
+
+
+/* For medium device */
+@media screen and (min-width: 576px) and (max-width: 992px) {
+  .teams {
+    flex-direction: column;
+  }
+
+  .our-features {
+    margin: 30px auto;
+    text-align: center;
   }
 }
