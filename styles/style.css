@@ -123,11 +123,11 @@ main > section {
 
 /* -------Features Section------- */
 .features {
-  gap: 100px;
+  gap: 140px;
 }
 
 .features p {
-  margin-bottom: 40px;
+  margin-bottom: 35px;
 }
 
 #feature-section-title {
@@ -148,6 +148,23 @@ main > section {
   margin-top: 0;
   margin-bottom: 0;
 }
+
+#experience-badge {
+  padding: 45px 42px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-left: -100px;
+  margin-top: -100px;
+}
+
+#experience-year {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.featured-architect img {
+  width: 100%;
+} 
 
 
 
@@ -205,12 +222,29 @@ main > section {
 }
 
 
+/* --------For Footer-------- */
+
+footer {
+  text-align: center;
+  margin-top: 130px;
+  margin-bottom: 120px;
+  align-items: center;
+}
+
+footer p {
+  font-size: 20px;
+  padding: 40px 0;
+}
+
+
+
+
 
 /* ---------------Responsive Media Query------------- */
 
 /* small device */
 @media screen and (max-width: 576px) {
-  .navbar, .nav-links, .teams {
+  .navbar, .nav-links, .teams, .features {
     flex-direction: column;
   }
 
@@ -237,6 +271,14 @@ main > section {
   max-width: 540px;
   margin: 0 auto 50px;
 }
+
+#experience-badge {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 35px 32px;
+  font-size: 1.5rem;
+}
+
 
 }
 
@@ -268,5 +310,24 @@ main > section {
   margin: 0 auto 50px;
 }
 
+.features {
+  gap: 40px;
+}
+
+.featured-architect {
+  align-items: center; 
+}
+
+#experience-badge {
+  margin-top: 20px;
+  margin-left: 20px;
+  padding: 35px 32px;
+  font-size: 1.25rem;
+}
+
+#experience-year {
+  font-size: 4rem;
+  font-weight: 600;
+}
 
 }
