@@ -121,11 +121,37 @@ main > section {
   margin-bottom: 30px;
 }
 
+/* -------Features Section------- */
+.features {
+  gap: 100px;
+}
+
+.features p {
+  margin-bottom: 40px;
+}
+
+#feature-section-title {
+  border-left: 5px solid #FF900E;
+  padding-left: 20px;
+}
+
+.feature-card {
+  padding: 30px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.145);
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.feature-card .feature-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 
 
 /* -------Some Facts Related Styles------- */
-
-
 .facts-container {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
